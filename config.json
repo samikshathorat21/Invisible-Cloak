@@ -1,0 +1,39 @@
+{
+  "camera_index": 0,
+  "width": 1280,
+  "height": 720,
+  "mirror": true,
+  "target_fps": 30,
+  "cloak_color": "blue",
+  "min_contour_area": 1000,
+  "morphology_kernel_size": 5,
+  "blur_amount": 3,
+  "soft_mask": false,
+  "soft_mask_blur": 3,
+  "shimmer_effect": false,
+  "glow_effect": false,
+  "screenshot_dir": "screenshots",
+  "recording_dir": "recordings",
+  "camera_movement_threshold": 30.0,
+  "adaptive_background": false,
+  "hsv": {
+    "blue": {
+      "lower": [90, 80, 80],
+      "upper": [130, 255, 255]
+    },
+    "green": {
+      "lower": [35, 60, 60],
+      "upper": [90, 255, 255]
+    },
+    "red": {
+      "lower1": [0, 100, 100],
+      "upper1": [10, 255, 255],
+      "lower2": [160, 100, 100],
+      "upper2": [179, 255, 255]
+    },
+    "custom": {
+      "lower": [0, 0, 0],
+      "upper": [179, 255, 255]
+    }
+  }
+}

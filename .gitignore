@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Media Output (ignore local recordings/screenshots)
+screenshots/*.jpg
+screenshots/*.png
+recordings/*.avi
+recordings/*.mp4
+
+# IDE / VS Code
+.vscode/
+.idea/
+.DS_Store
